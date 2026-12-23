@@ -1,4 +1,4 @@
 # Last successful verification of the published lists against upstream.
-date: 2026-12-22
-geoip.dat: 31ceabbf958c006ba8f020d599dfff55e4a32ed700687fd27501aae531c988c7
-geosite.dat: a6ab05def524a6c35186c52b8934af309df37884bb14ede6e74120e977e8b021
+date: 2026-12-23
+geoip.dat: 74b6112d0042e72fd891cce5d11d4b9fe77f3b16c6fd29ad777e25670d43eb3f
+geosite.dat: a8b11eb1966b69c2d77574ff5fd8659a57c09a4007c50c44dae5fbe7099a7491
